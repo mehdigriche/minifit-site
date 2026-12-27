@@ -305,6 +305,12 @@ th { background: var(--surface-tinted); font-weight: 800; color: var(--text); fo
 td { color: var(--text-secondary); }
 tr:last-child td { border-bottom: none; }
 
+/* On a phone the whole table shows: sideways, its middle was cut off. */
+@media (max-width: 600px) {
+  table { min-width: 0; font-size: 15px; }
+  th, td { padding: 11px 10px; }
+}
+
 /* ---------- Footer ---------- */
 
 footer.site {
