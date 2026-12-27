@@ -3,11 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MiniFit — Fight the sit</title>
+<title>MiniFit: Fight the sit</title>
 <meta name="description" content="MiniFit breaks up sedentary days with 30–60 second movement bursts you can do anywhere. Reminders, streaks, and badges keep you moving.">
-<meta property="og:title" content="MiniFit — Fight the sit">
+<meta property="og:title" content="MiniFit: Fight the sit">
 <meta property="og:description" content="30–60 second movement bursts, fitted into the gaps in your day. No gym, no gear.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mehdigriche.github.io/minifit-site/">
+<meta property="og:image" content="https://mehdigriche.github.io/minifit-site/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Movi the bear asleep at the desk, next to the words Fight the sit">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Safari shows its own App Store banner with this, from the day the app is out. -->
+<meta name="apple-itunes-app" content="app-id=6797604223">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="assets/style.css">
@@ -28,55 +36,102 @@
 
 <section class="hero">
   <div class="wrap">
-    <img class="mascot" src="assets/movi-hero.png" alt="Movi, the MiniFit mascot, with fists raised">
+    <div class="rooms">
+      <figure><img src="assets/room-stiff.webp" width="900" height="600" alt="Movi the bear asleep at the desk, in a room with a cat, a guitar and a wreath"><figcaption>After hours in the chair</figcaption></figure>
+      <figure><img src="assets/room-up.webp" width="900" height="600" alt="The same room, with Movi up and dancing to the radio"><figcaption>After one 30-second move</figcaption></figure>
+    </div>
     <span class="tagline">Fight the sit</span>
     <h1>Movement that fits<br>between meetings.</h1>
     <p class="lede">Sitting all day adds up. MiniFit breaks it up with quick, 30–60 second movement bursts you can do at your desk, on a call, or anywhere you happen to be standing.</p>
+    <!-- Take "hidden" off on the day the app is out. -->
+    <a class="btn" href="https://apps.apple.com/app/id6797604223" hidden>Get it on the App Store</a>
     <a class="btn" href="support/">Get in touch</a>
   </div>
 </section>
 
 <div class="wrap">
+  <div class="shots">
+    <figure><img src="assets/app-burst.webp" width="480" height="956" loading="lazy" alt="Movi doing air squats, nine seconds left"><figcaption>One move, 30 seconds.</figcaption></figure>
+    <figure><img src="assets/app-plan.webp" width="480" height="956" loading="lazy" alt="Day 5 of ten days for the neck: four paw stamps and three moves"><figcaption>Ten days for a stiff neck.</figcaption></figure>
+    <figure><img src="assets/app-bars.webp" width="480" height="956" loading="lazy" alt="The end of the ten days: ten paw stamps, and three bars for how stiff the neck was on day 1, halfway and now"><figcaption>Day 1 and day 10, in your own words.</figcaption></figure>
+    <figure><img src="assets/app-streak.webp" width="480" height="956" loading="lazy" alt="December with a 162-day streak, weekends off"><figcaption>A day off never breaks your streak.</figcaption></figure>
+  </div>
+</div>
+
+<div class="wrap">
   <div class="features">
 
     <div class="card">
-      <div class="emoji">⚡</div>
+      <img class="badge" src="assets/badge-bursts.webp" width="56" height="56" alt="">
       <h3>Bursts, not workouts</h3>
       <p>No gym clothes, no equipment, no scheduling. One burst takes under a minute and slots into the gaps you already have.</p>
     </div>
 
     <div class="card">
-      <div class="emoji sage">🔔</div>
+      <img class="badge" src="assets/badge-calendar.webp" width="56" height="56" alt="">
       <h3>Reminders that read the room</h3>
-      <p>A nudge every 20 to 120 minutes, on your schedule. Quiet-mode exercises for shared spaces, and reminders that respect your Do Not Disturb hours.</p>
+      <p>A few short nudges a day, only on the days and in the hours you choose. Switch loud moves off and Movi leaves out the jumping.</p>
     </div>
 
     <div class="card">
-      <div class="emoji xp">🔥</div>
+      <img class="badge" src="assets/badge-plan.svg" width="56" height="56" alt="">
+      <h3>Ten days for what is stiff</h3>
+      <p>Pick your neck, back, hips or wrists. Three short moves a day, a little longer as you go, and a missed day waits for you. The first plan is free.</p>
+    </div>
+
+    <div class="card">
+      <img class="badge" src="assets/badge-streak.webp" width="56" height="56" alt="">
       <h3>Streaks worth keeping</h3>
-      <p>Daily streaks, XP, and levels turn small movements into visible progress — with Streak Shield to cover the days life gets in the way.</p>
+      <p>Your streak follows your week: the days you take off never break it. A Streak Shield covers a day you missed.</p>
     </div>
 
     <div class="card">
-      <div class="emoji level">🏆</div>
-      <h3>96 exercises, 68 badges</h3>
-      <p>Standing, desk, and floor exercises for every space you're in, plus badges and milestones that unlock as you go.</p>
+      <img class="badge" src="assets/badge-moves.webp" width="56" height="56" alt="">
+      <h3>Movi shows you how</h3>
+      <p>145 standing, desk and floor moves, each one acted out by Movi. 68 of them are free, the rest come with MiniFit Pro.</p>
     </div>
 
     <div class="card">
-      <div class="emoji sage">👟</div>
+      <img class="badge" src="assets/badge-room.webp" width="56" height="56" alt="">
+      <h3>A room that fills up</h3>
+      <p>Movi sinks while you sit and springs back when you move. Every few days you were active bring something home: a plant, a guitar, one day a cat.</p>
+    </div>
+
+    <div class="card">
+      <img class="badge" src="assets/badge-steps.webp" width="56" height="56" alt="">
       <h3>Step challenges</h3>
-      <p>Connect Apple Health and your daily steps count toward long-run challenges — including a million steps in a year.</p>
+      <p>Connect Apple Health and your daily steps count toward long-run challenges, up to a million steps in a year.</p>
     </div>
 
     <div class="card">
-      <div class="emoji">👥</div>
-      <h3>Better with friends</h3>
-      <p>Add friends by code, compare progress, and share challenges. Movement is easier when someone else is doing it too.</p>
+      <img class="badge" src="assets/badge-start.webp" width="56" height="56" alt="">
+      <h3>No account needed</h3>
+      <p>Open it and move. Sign in later if you want your progress on every device.</p>
     </div>
 
   </div>
 </div>
+
+<section class="why" id="why-30-seconds">
+  <div class="wrap">
+    <h2>Why 30 seconds?</h2>
+    <p class="lead">Because it fits between two emails, so you will do it. A short move you make beats a long workout you put off.</p>
+
+    <h3>Some beats none</h3>
+    <p>The World Health Organization says it in one line: doing some physical activity is better than doing none.</p>
+    <p class="source"><a href="https://doi.org/10.1136/bjsports-2020-102955">WHO guidelines on physical activity and sedentary behaviour. Bull and others, British Journal of Sports Medicine, 2020.</a></p>
+
+    <h3>Very short bouts showed up</h3>
+    <p>A study followed 25,241 adults in the UK who did no workouts. Those with about three bouts a day of brisk movement, one or two minutes each, were 38 to 40 percent less likely to die in the years after than those with none. That is a link, not a proof, and those bouts were harder than most moves in MiniFit.</p>
+    <p class="source"><a href="https://doi.org/10.1038/s41591-022-02100-x">Stamatakis and others, Nature Medicine, 2022.</a></p>
+
+    <h3>Two minutes a day helped at the office</h3>
+    <p>A study took 198 office workers whose neck and shoulders already hurt often. Those who trained them with an elastic band for two minutes a day, five days a week, had headaches less often after ten weeks.</p>
+    <p class="source"><a href="https://doi.org/10.5271/sjweh.3170">Andersen and others, Scandinavian Journal of Work, Environment &amp; Health, 2011.</a></p>
+
+    <div class="callout"><p><strong>What nobody has shown:</strong> that 30 is a magic number. It is where we start. MiniFit does not replace walks, sport or a doctor.</p></div>
+  </div>
+</section>
 
 <footer class="site">
   <div class="wrap">
